@@ -15,9 +15,7 @@ A native Android application for discovering, managing, and organizing your favo
 - **Image Loading** - Efficient image handling with Picasso library
 - **Material Design UI** - Modern, clean interface with bottom navigation
 
-## 📱 Screenshots
 
-*Add your app screenshots here*
 
 ## 🛠️ Tech Stack
 
