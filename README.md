@@ -1,6 +1,4 @@
-
-
-# 🍽️ RecipeFinder
+﻿# 🍽️ RecipeFinder
 
 A native Android application for discovering, managing, and organizing your favorite recipes. Built with Java and powered by Firebase for authentication and cloud storage.
 
@@ -47,7 +45,7 @@ A native Android application for discovering, managing, and organizing your favo
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/RecipeFinder.git
+   git clone https://github.com/muhammadhozaif/RecipeFinder.git
    cd RecipeFinder
    ```
 
@@ -113,5 +111,3 @@ app/src/main/java/com/example/recipefinder/
 
 - Android 7.0 (Nougat) and above
 - Mobile phones and tablets
-
-
