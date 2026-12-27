@@ -45,8 +45,8 @@ A native Android application for discovering, managing, and organizing your favo
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/muhammadhozaif/RecipeFinder.git
-   cd RecipeFinder
+   git clone https://github.com/muhammadhozaif/recipe-finder-android.git
+   cd recipe-finder-android
    ```
 
 2. **Open in Android Studio**
